@@ -20,11 +20,19 @@ API pour gérer un blog simple, développée avec **Node.js + Express + SQLite**
 
 ```bash
 # 1. Cloner le dépôt
-git clone https://github.com//blog-api-inf222.git
+git clone https://github.com/Linfaigk4/blog-api-inf222
 cd blog-api-inf222
 
 # 2. Installer les dépendances
 npm install
+
+npm install express
+
+npm install sqlite3
+
+npm install swagger-ui-express swaggerjsdocs
+
+npm install nodemon --save-dev
 
 # 3. Lancer le serveur
 npx nodemon app.js
